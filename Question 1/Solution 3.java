@@ -19,8 +19,10 @@ class Solution {
             if(nums[i]==el)
                 count1++;
         }
+
         if(count1>nums.length/2)
             return el;
+
         return 0;
     }
 }
